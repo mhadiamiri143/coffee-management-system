@@ -4,7 +4,8 @@ A Java web application for running a coffee shop (products, stock, orders, custo
 staff, sales reports), used as the subject of a **Software Dependability** analysis
 (course project, Option #2: dependability analysis of our own Java web project).
 
-> **Status: Phase 1 (project skeleton).** Only a minimal Spring Boot application exists so far.
+> **Status: Phase 1 complete (project skeleton), verified locally.** Only a minimal Spring Boot application exists so far.
+> See [Phase 1 verification](docs/verification/phase1-local-build.md).
 > Nothing else in this README is implemented yet. Results are added only after they have
 > actually been produced.
 
@@ -32,6 +33,7 @@ Expected: the test passes and the browser shows `pong`.
 - [Assessment of the original project](docs/00-legacy-assessment.md)
 - [Tool applicability matrix](docs/01-tool-applicability.md)
 - [Architecture](docs/02-architecture.md)
+- [Phase 1 local build verification](docs/verification/phase1-local-build.md)
 
 ## AI assistance
 Development is assisted by Claude (Anthropic). Commits created with its help carry a
